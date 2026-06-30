@@ -1,0 +1,4586 @@
+
+> buildspace-os@0.1.0 dev
+> next dev --port 3000
+
+▲ Next.js 16.2.9 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.1.6:3000
+✓ Ready in 1612ms
+
+ GET / 200 in 933ms (next.js: 196ms, application-code: 738ms)
+ GET / 200 in 187ms (next.js: 4ms, application-code: 183ms)
+ GET / 200 in 216ms (next.js: 7ms, application-code: 209ms)
+ GET / 200 in 366ms (next.js: 13ms, application-code: 353ms)
+✓ Compiled in 1637ms
+ GET / 200 in 143ms (next.js: 66ms, application-code: 77ms)
+ GET / 200 in 55ms (next.js: 4ms, application-code: 51ms)
+ GET / 200 in 309ms (next.js: 108ms, application-code: 201ms)
+ GET / 200 in 169ms (next.js: 5ms, application-code: 165ms)
+ GET / 200 in 209ms (next.js: 35ms, application-code: 174ms)
+ GET / 200 in 210ms (next.js: 67ms, application-code: 144ms)
+ GET / 200 in 214ms (next.js: 8ms, application-code: 205ms)
+ GET / 200 in 214ms (next.js: 95ms, application-code: 119ms)
+ GET / 200 in 219ms (next.js: 6ms, application-code: 214ms)
+ GET / 200 in 175ms (next.js: 7ms, application-code: 168ms)
+ GET / 200 in 175ms (next.js: 7ms, application-code: 168ms)
+ GET / 200 in 175ms (next.js: 33ms, application-code: 142ms)
+ GET / 200 in 208ms (next.js: 62ms, application-code: 145ms)
+ GET / 200 in 152ms (next.js: 38ms, application-code: 114ms)
+ GET / 200 in 81ms (next.js: 6ms, application-code: 75ms)
+ GET / 200 in 46ms (next.js: 9ms, application-code: 36ms)
+✓ Compiled in 300ms
+ GET / 200 in 57ms (next.js: 31ms, application-code: 27ms)
+ GET / 200 in 95ms (next.js: 44ms, application-code: 51ms)
+ GET / 200 in 20ms (next.js: 2ms, application-code: 18ms)
+✓ Compiled in 124ms
+ GET / 200 in 130ms (next.js: 90ms, application-code: 40ms)
+✓ Compiled in 86ms
+ GET / 200 in 138ms (next.js: 53ms, application-code: 85ms)
+ GET / 200 in 53ms (next.js: 7ms, application-code: 46ms)
+ GET / 200 in 113ms (next.js: 78ms, application-code: 36ms)
+  Reload env: .env
+✓ Compiled in 65ms
+ GET / 200 in 372ms (next.js: 163ms, application-code: 209ms)
+ GET / 200 in 146ms (next.js: 41ms, application-code: 105ms)
+ GET / 200 in 80ms (next.js: 6ms, application-code: 75ms)
+ GET / 200 in 80ms (next.js: 33ms, application-code: 48ms)
+✓ Compiled in 165ms
+ GET / 200 in 115ms (next.js: 71ms, application-code: 44ms)
+⨯ ./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  [90m29 |[0m   [33mYAxis[0m,
+  [90m30 |[0m } [36mfrom[0m [32m"recharts"[0m;
+[31m[1m>[0m [90m31 |[0m [36mimport[0m {
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m32 |[0m   [33mActivity[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m33 |[0m   [33mBraces[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m34 |[0m   [33mCalendarDays[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m35 |[0m   [33mCheckCircle2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m36 |[0m   [33mCircle[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m37 |[0m   [33mClock3[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m38 |[0m   [33mCode2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m39 |[0m   [33mDownload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m40 |[0m   [33mFile[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m41 |[0m   [33mFileImage[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m42 |[0m   [33mFileText[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m43 |[0m   [33mFolder[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m44 |[0m   [33mGithub[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m45 |[0m   [33mGitPullRequest[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m46 |[0m   [33mGrid2X2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m47 |[0m   [33mInbox[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m48 |[0m   [33mLayoutList[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m49 |[0m   [33mList[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m50 |[0m   [33mLoader2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m51 |[0m   [33mMoon[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m52 |[0m   [33mPaperclip[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m53 |[0m   [33mPlay[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m54 |[0m   [33mPlus[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m55 |[0m   [33mSearch[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m56 |[0m   [33mSend[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m57 |[0m   [33mSparkles[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m58 |[0m   [33mTable2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m59 |[0m   [33mTags[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m60 |[0m   [33mUpload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m61 |[0m   [33mWand2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m62 |[0m   [33mZap[0m,
+  [90m   |[0m [31m[1m^^^^^^[0m
+[31m[1m>[0m [90m63 |[0m   [33mTerminalSquare[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m64 |[0m } [36mfrom[0m [32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m65 |[0m [36mimport[0m {
+  [90m66 |[0m   heatmap,
+  [90m67 |[0m   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+
+./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  [90m29 |[0m   [33mYAxis[0m,
+  [90m30 |[0m } [36mfrom[0m [32m"recharts"[0m;
+[31m[1m>[0m [90m31 |[0m [36mimport[0m {
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m32 |[0m   [33mActivity[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m33 |[0m   [33mBraces[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m34 |[0m   [33mCalendarDays[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m35 |[0m   [33mCheckCircle2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m36 |[0m   [33mCircle[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m37 |[0m   [33mClock3[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m38 |[0m   [33mCode2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m39 |[0m   [33mDownload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m40 |[0m   [33mFile[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m41 |[0m   [33mFileImage[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m42 |[0m   [33mFileText[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m43 |[0m   [33mFolder[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m44 |[0m   [33mGithub[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m45 |[0m   [33mGitPullRequest[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m46 |[0m   [33mGrid2X2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m47 |[0m   [33mInbox[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m48 |[0m   [33mLayoutList[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m49 |[0m   [33mList[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m50 |[0m   [33mLoader2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m51 |[0m   [33mMoon[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m52 |[0m   [33mPaperclip[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m53 |[0m   [33mPlay[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m54 |[0m   [33mPlus[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m55 |[0m   [33mSearch[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m56 |[0m   [33mSend[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m57 |[0m   [33mSparkles[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m58 |[0m   [33mTable2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m59 |[0m   [33mTags[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m60 |[0m   [33mUpload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m61 |[0m   [33mWand2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m62 |[0m   [33mZap[0m,
+  [90m   |[0m [31m[1m^^^^^^[0m
+[31m[1m>[0m [90m63 |[0m   [33mTerminalSquare[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m64 |[0m } [36mfrom[0m [32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m65 |[0m [36mimport[0m {
+  [90m66 |[0m   heatmap,
+  [90m67 |[0m   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-ssr] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+ GET / 500 in 1321ms (next.js: 1127ms, application-code: 194ms)
+⨯ ./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  [90m29 |[0m   [33mYAxis[0m,
+  [90m30 |[0m } [36mfrom[0m [32m"recharts"[0m;
+[31m[1m>[0m [90m31 |[0m [36mimport[0m {
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m32 |[0m   [33mActivity[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m33 |[0m   [33mBraces[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m34 |[0m   [33mCalendarDays[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m35 |[0m   [33mCheckCircle2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m36 |[0m   [33mCircle[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m37 |[0m   [33mClock3[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m38 |[0m   [33mCode2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m39 |[0m   [33mDownload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m40 |[0m   [33mFile[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m41 |[0m   [33mFileImage[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m42 |[0m   [33mFileText[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m43 |[0m   [33mFolder[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m44 |[0m   [33mGithub[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m45 |[0m   [33mGitPullRequest[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m46 |[0m   [33mGrid2X2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m47 |[0m   [33mInbox[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m48 |[0m   [33mLayoutList[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m49 |[0m   [33mList[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m50 |[0m   [33mLoader2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m51 |[0m   [33mMoon[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m52 |[0m   [33mPaperclip[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m53 |[0m   [33mPlay[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m54 |[0m   [33mPlus[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m55 |[0m   [33mSearch[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m56 |[0m   [33mSend[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m57 |[0m   [33mSparkles[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m58 |[0m   [33mTable2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m59 |[0m   [33mTags[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m60 |[0m   [33mUpload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m61 |[0m   [33mWand2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m62 |[0m   [33mZap[0m,
+  [90m   |[0m [31m[1m^^^^^^[0m
+[31m[1m>[0m [90m63 |[0m   [33mTerminalSquare[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m64 |[0m } [36mfrom[0m [32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m65 |[0m [36mimport[0m {
+  [90m66 |[0m   heatmap,
+  [90m67 |[0m   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+
+./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  [90m29 |[0m   [33mYAxis[0m,
+  [90m30 |[0m } [36mfrom[0m [32m"recharts"[0m;
+[31m[1m>[0m [90m31 |[0m [36mimport[0m {
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m32 |[0m   [33mActivity[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m33 |[0m   [33mBraces[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m34 |[0m   [33mCalendarDays[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m35 |[0m   [33mCheckCircle2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m36 |[0m   [33mCircle[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m37 |[0m   [33mClock3[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m38 |[0m   [33mCode2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m39 |[0m   [33mDownload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m40 |[0m   [33mFile[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m41 |[0m   [33mFileImage[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m42 |[0m   [33mFileText[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m43 |[0m   [33mFolder[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m44 |[0m   [33mGithub[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m45 |[0m   [33mGitPullRequest[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m46 |[0m   [33mGrid2X2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m47 |[0m   [33mInbox[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m48 |[0m   [33mLayoutList[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m49 |[0m   [33mList[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m50 |[0m   [33mLoader2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m51 |[0m   [33mMoon[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m52 |[0m   [33mPaperclip[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m53 |[0m   [33mPlay[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m54 |[0m   [33mPlus[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m55 |[0m   [33mSearch[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m56 |[0m   [33mSend[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m57 |[0m   [33mSparkles[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m58 |[0m   [33mTable2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m59 |[0m   [33mTags[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m60 |[0m   [33mUpload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m61 |[0m   [33mWand2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m62 |[0m   [33mZap[0m,
+  [90m   |[0m [31m[1m^^^^^^[0m
+[31m[1m>[0m [90m63 |[0m   [33mTerminalSquare[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m64 |[0m } [36mfrom[0m [32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m65 |[0m [36mimport[0m {
+  [90m66 |[0m   heatmap,
+  [90m67 |[0m   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-ssr] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+⨯ ./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  [90m29 |[0m   [33mYAxis[0m,
+  [90m30 |[0m } [36mfrom[0m [32m"recharts"[0m;
+[31m[1m>[0m [90m31 |[0m [36mimport[0m {
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m32 |[0m   [33mActivity[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m33 |[0m   [33mBraces[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m34 |[0m   [33mCalendarDays[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m35 |[0m   [33mCheckCircle2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m36 |[0m   [33mCircle[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m37 |[0m   [33mClock3[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m38 |[0m   [33mCode2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m39 |[0m   [33mDownload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m40 |[0m   [33mFile[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m41 |[0m   [33mFileImage[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m42 |[0m   [33mFileText[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m43 |[0m   [33mFolder[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m44 |[0m   [33mGithub[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m45 |[0m   [33mGitPullRequest[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m46 |[0m   [33mGrid2X2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m47 |[0m   [33mInbox[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m48 |[0m   [33mLayoutList[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m49 |[0m   [33mList[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m50 |[0m   [33mLoader2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m51 |[0m   [33mMoon[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m52 |[0m   [33mPaperclip[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m53 |[0m   [33mPlay[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m54 |[0m   [33mPlus[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m55 |[0m   [33mSearch[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m56 |[0m   [33mSend[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m57 |[0m   [33mSparkles[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m58 |[0m   [33mTable2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m59 |[0m   [33mTags[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m60 |[0m   [33mUpload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m61 |[0m   [33mWand2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m62 |[0m   [33mZap[0m,
+  [90m   |[0m [31m[1m^^^^^^[0m
+[31m[1m>[0m [90m63 |[0m   [33mTerminalSquare[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m64 |[0m } [36mfrom[0m [32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m65 |[0m [36mimport[0m {
+  [90m66 |[0m   heatmap,
+  [90m67 |[0m   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+
+./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  [90m29 |[0m   [33mYAxis[0m,
+  [90m30 |[0m } [36mfrom[0m [32m"recharts"[0m;
+[31m[1m>[0m [90m31 |[0m [36mimport[0m {
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m32 |[0m   [33mActivity[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m33 |[0m   [33mBraces[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m34 |[0m   [33mCalendarDays[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m35 |[0m   [33mCheckCircle2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m36 |[0m   [33mCircle[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m37 |[0m   [33mClock3[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m38 |[0m   [33mCode2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m39 |[0m   [33mDownload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m40 |[0m   [33mFile[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m41 |[0m   [33mFileImage[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m42 |[0m   [33mFileText[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m43 |[0m   [33mFolder[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m44 |[0m   [33mGithub[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m45 |[0m   [33mGitPullRequest[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m46 |[0m   [33mGrid2X2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m47 |[0m   [33mInbox[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m48 |[0m   [33mLayoutList[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m49 |[0m   [33mList[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m50 |[0m   [33mLoader2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m51 |[0m   [33mMoon[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m52 |[0m   [33mPaperclip[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m53 |[0m   [33mPlay[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m54 |[0m   [33mPlus[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m55 |[0m   [33mSearch[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m56 |[0m   [33mSend[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m57 |[0m   [33mSparkles[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m58 |[0m   [33mTable2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m59 |[0m   [33mTags[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m60 |[0m   [33mUpload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m61 |[0m   [33mWand2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m62 |[0m   [33mZap[0m,
+  [90m   |[0m [31m[1m^^^^^^[0m
+[31m[1m>[0m [90m63 |[0m   [33mTerminalSquare[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m64 |[0m } [36mfrom[0m [32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m65 |[0m [36mimport[0m {
+  [90m66 |[0m   heatmap,
+  [90m67 |[0m   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-ssr] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+ GET / 500 in 20ms (next.js: 13ms, application-code: 8ms)
+ GET / 500 in 27ms (next.js: 14ms, application-code: 13ms)
+⨯ ./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  [90m29 |[0m   [33mYAxis[0m,
+  [90m30 |[0m } [36mfrom[0m [32m"recharts"[0m;
+[31m[1m>[0m [90m31 |[0m [36mimport[0m {
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m32 |[0m   [33mActivity[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m33 |[0m   [33mBraces[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m34 |[0m   [33mCalendarDays[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m35 |[0m   [33mCheckCircle2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m36 |[0m   [33mCircle[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m37 |[0m   [33mClock3[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m38 |[0m   [33mCode2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m39 |[0m   [33mDownload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m40 |[0m   [33mFile[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m41 |[0m   [33mFileImage[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m42 |[0m   [33mFileText[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m43 |[0m   [33mFolder[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m44 |[0m   [33mGithub[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m45 |[0m   [33mGitPullRequest[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m46 |[0m   [33mGrid2X2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m47 |[0m   [33mInbox[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m48 |[0m   [33mLayoutList[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m49 |[0m   [33mList[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m50 |[0m   [33mLoader2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m51 |[0m   [33mMoon[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m52 |[0m   [33mPaperclip[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m53 |[0m   [33mPlay[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m54 |[0m   [33mPlus[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m55 |[0m   [33mSearch[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m56 |[0m   [33mSend[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m57 |[0m   [33mSparkles[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m58 |[0m   [33mTable2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m59 |[0m   [33mTags[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m60 |[0m   [33mUpload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m61 |[0m   [33mWand2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m62 |[0m   [33mZap[0m,
+  [90m   |[0m [31m[1m^^^^^^[0m
+[31m[1m>[0m [90m63 |[0m   [33mTerminalSquare[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m64 |[0m } [36mfrom[0m [32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m65 |[0m [36mimport[0m {
+  [90m66 |[0m   heatmap,
+  [90m67 |[0m   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+
+./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  [90m29 |[0m   [33mYAxis[0m,
+  [90m30 |[0m } [36mfrom[0m [32m"recharts"[0m;
+[31m[1m>[0m [90m31 |[0m [36mimport[0m {
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m32 |[0m   [33mActivity[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m33 |[0m   [33mBraces[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m34 |[0m   [33mCalendarDays[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m35 |[0m   [33mCheckCircle2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m36 |[0m   [33mCircle[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m37 |[0m   [33mClock3[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m38 |[0m   [33mCode2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m39 |[0m   [33mDownload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m40 |[0m   [33mFile[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m41 |[0m   [33mFileImage[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m42 |[0m   [33mFileText[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m43 |[0m   [33mFolder[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m44 |[0m   [33mGithub[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m45 |[0m   [33mGitPullRequest[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m46 |[0m   [33mGrid2X2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m47 |[0m   [33mInbox[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m48 |[0m   [33mLayoutList[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m49 |[0m   [33mList[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m50 |[0m   [33mLoader2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m51 |[0m   [33mMoon[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m52 |[0m   [33mPaperclip[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m53 |[0m   [33mPlay[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m54 |[0m   [33mPlus[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m55 |[0m   [33mSearch[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m56 |[0m   [33mSend[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m57 |[0m   [33mSparkles[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m58 |[0m   [33mTable2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m59 |[0m   [33mTags[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m60 |[0m   [33mUpload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m61 |[0m   [33mWand2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m62 |[0m   [33mZap[0m,
+  [90m   |[0m [31m[1m^^^^^^[0m
+[31m[1m>[0m [90m63 |[0m   [33mTerminalSquare[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m64 |[0m } [36mfrom[0m [32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m65 |[0m [36mimport[0m {
+  [90m66 |[0m   heatmap,
+  [90m67 |[0m   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-ssr] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+ GET / 500 in 19ms (next.js: 7ms, application-code: 12ms)
+[browser] Uncaught Error: ./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  29 |   YAxis,
+  30 | } from "recharts";
+> 31 | import {
+     | ^^^^^^^
+> 32 |   Activity,
+     | ^^^^^^^^^^^
+> 33 |   Braces,
+     | ^^^^^^^^^
+> 34 |   CalendarDays,
+     | ^^^^^^^^^^^^^^^
+> 35 |   CheckCircle2,
+     | ^^^^^^^^^^^^^^^
+> 36 |   Circle,
+     | ^^^^^^^^^
+> 37 |   Clock3,
+     | ^^^^^^^^^
+> 38 |   Code2,
+     | ^^^^^^^^
+> 39 |   Download,
+     | ^^^^^^^^^^^
+> 40 |   File,
+     | ^^^^^^^
+> 41 |   FileImage,
+     | ^^^^^^^^^^^^
+> 42 |   FileText,
+     | ^^^^^^^^^^^
+> 43 |   Folder,
+     | ^^^^^^^^^
+> 44 |   Github,
+     | ^^^^^^^^^
+> 45 |   GitPullRequest,
+     | ^^^^^^^^^^^^^^^^^
+> 46 |   Grid2X2,
+     | ^^^^^^^^^^
+> 47 |   Inbox,
+     | ^^^^^^^^
+> 48 |   LayoutList,
+     | ^^^^^^^^^^^^^
+> 49 |   List,
+     | ^^^^^^^
+> 50 |   Loader2,
+     | ^^^^^^^^^^
+> 51 |   Moon,
+     | ^^^^^^^
+> 52 |   Paperclip,
+     | ^^^^^^^^^^^^
+> 53 |   Play,
+     | ^^^^^^^
+> 54 |   Plus,
+     | ^^^^^^^
+> 55 |   Search,
+     | ^^^^^^^^^
+> 56 |   Send,
+     | ^^^^^^^
+> 57 |   Sparkles,
+     | ^^^^^^^^^^^
+> 58 |   Table2,
+     | ^^^^^^^^^
+> 59 |   Tags,
+     | ^^^^^^^
+> 60 |   Upload,
+     | ^^^^^^^^^
+> 61 |   Wand2,
+     | ^^^^^^^^
+> 62 |   Zap,
+     | ^^^^^^
+> 63 |   TerminalSquare,
+     | ^^^^^^^^^^^^^^^^^
+> 64 | } from "lucide-react";
+     | ^^^^^^^^^^^^^^^^^^^^^^
+  65 | import {
+  66 |   heatmap,
+  67 |   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+    at <unknown> (Error: ./src/components/os/app-modules.tsx:31:1)
+    at <unknown> (Error: (./src/components/os/app-modules.tsx:31:1)
+⨯ ./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  [90m29 |[0m   [33mYAxis[0m,
+  [90m30 |[0m } [36mfrom[0m [32m"recharts"[0m;
+[31m[1m>[0m [90m31 |[0m [36mimport[0m {
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m32 |[0m   [33mActivity[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m33 |[0m   [33mBraces[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m34 |[0m   [33mCalendarDays[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m35 |[0m   [33mCheckCircle2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m36 |[0m   [33mCircle[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m37 |[0m   [33mClock3[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m38 |[0m   [33mCode2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m39 |[0m   [33mDownload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m40 |[0m   [33mFile[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m41 |[0m   [33mFileImage[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m42 |[0m   [33mFileText[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m43 |[0m   [33mFolder[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m44 |[0m   [33mGithub[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m45 |[0m   [33mGitPullRequest[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m46 |[0m   [33mGrid2X2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m47 |[0m   [33mInbox[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m48 |[0m   [33mLayoutList[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m49 |[0m   [33mList[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m50 |[0m   [33mLoader2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m51 |[0m   [33mMoon[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m52 |[0m   [33mPaperclip[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m53 |[0m   [33mPlay[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m54 |[0m   [33mPlus[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m55 |[0m   [33mSearch[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m56 |[0m   [33mSend[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m57 |[0m   [33mSparkles[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m58 |[0m   [33mTable2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m59 |[0m   [33mTags[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m60 |[0m   [33mUpload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m61 |[0m   [33mWand2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m62 |[0m   [33mZap[0m,
+  [90m   |[0m [31m[1m^^^^^^[0m
+[31m[1m>[0m [90m63 |[0m   [33mTerminalSquare[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m64 |[0m } [36mfrom[0m [32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m65 |[0m [36mimport[0m {
+  [90m66 |[0m   heatmap,
+  [90m67 |[0m   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+
+./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  [90m29 |[0m   [33mYAxis[0m,
+  [90m30 |[0m } [36mfrom[0m [32m"recharts"[0m;
+[31m[1m>[0m [90m31 |[0m [36mimport[0m {
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m32 |[0m   [33mActivity[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m33 |[0m   [33mBraces[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m34 |[0m   [33mCalendarDays[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m35 |[0m   [33mCheckCircle2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m36 |[0m   [33mCircle[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m37 |[0m   [33mClock3[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m38 |[0m   [33mCode2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m39 |[0m   [33mDownload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m40 |[0m   [33mFile[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m41 |[0m   [33mFileImage[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m42 |[0m   [33mFileText[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m43 |[0m   [33mFolder[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m44 |[0m   [33mGithub[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m45 |[0m   [33mGitPullRequest[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m46 |[0m   [33mGrid2X2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m47 |[0m   [33mInbox[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m48 |[0m   [33mLayoutList[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m49 |[0m   [33mList[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m50 |[0m   [33mLoader2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m51 |[0m   [33mMoon[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m52 |[0m   [33mPaperclip[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m53 |[0m   [33mPlay[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m54 |[0m   [33mPlus[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m55 |[0m   [33mSearch[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m56 |[0m   [33mSend[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m57 |[0m   [33mSparkles[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m58 |[0m   [33mTable2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m59 |[0m   [33mTags[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m60 |[0m   [33mUpload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m61 |[0m   [33mWand2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m62 |[0m   [33mZap[0m,
+  [90m   |[0m [31m[1m^^^^^^[0m
+[31m[1m>[0m [90m63 |[0m   [33mTerminalSquare[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m64 |[0m } [36mfrom[0m [32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m65 |[0m [36mimport[0m {
+  [90m66 |[0m   heatmap,
+  [90m67 |[0m   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-ssr] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+ GET / 500 in 82ms (next.js: 65ms, application-code: 17ms)
+[browser] Uncaught Error: ./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  29 |   YAxis,
+  30 | } from "recharts";
+> 31 | import {
+     | ^^^^^^^
+> 32 |   Activity,
+     | ^^^^^^^^^^^
+> 33 |   Braces,
+     | ^^^^^^^^^
+> 34 |   CalendarDays,
+     | ^^^^^^^^^^^^^^^
+> 35 |   CheckCircle2,
+     | ^^^^^^^^^^^^^^^
+> 36 |   Circle,
+     | ^^^^^^^^^
+> 37 |   Clock3,
+     | ^^^^^^^^^
+> 38 |   Code2,
+     | ^^^^^^^^
+> 39 |   Download,
+     | ^^^^^^^^^^^
+> 40 |   File,
+     | ^^^^^^^
+> 41 |   FileImage,
+     | ^^^^^^^^^^^^
+> 42 |   FileText,
+     | ^^^^^^^^^^^
+> 43 |   Folder,
+     | ^^^^^^^^^
+> 44 |   Github,
+     | ^^^^^^^^^
+> 45 |   GitPullRequest,
+     | ^^^^^^^^^^^^^^^^^
+> 46 |   Grid2X2,
+     | ^^^^^^^^^^
+> 47 |   Inbox,
+     | ^^^^^^^^
+> 48 |   LayoutList,
+     | ^^^^^^^^^^^^^
+> 49 |   List,
+     | ^^^^^^^
+> 50 |   Loader2,
+     | ^^^^^^^^^^
+> 51 |   Moon,
+     | ^^^^^^^
+> 52 |   Paperclip,
+     | ^^^^^^^^^^^^
+> 53 |   Play,
+     | ^^^^^^^
+> 54 |   Plus,
+     | ^^^^^^^
+> 55 |   Search,
+     | ^^^^^^^^^
+> 56 |   Send,
+     | ^^^^^^^
+> 57 |   Sparkles,
+     | ^^^^^^^^^^^
+> 58 |   Table2,
+     | ^^^^^^^^^
+> 59 |   Tags,
+     | ^^^^^^^
+> 60 |   Upload,
+     | ^^^^^^^^^
+> 61 |   Wand2,
+     | ^^^^^^^^
+> 62 |   Zap,
+     | ^^^^^^
+> 63 |   TerminalSquare,
+     | ^^^^^^^^^^^^^^^^^
+> 64 | } from "lucide-react";
+     | ^^^^^^^^^^^^^^^^^^^^^^
+  65 | import {
+  66 |   heatmap,
+  67 |   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+    at <unknown> (Error: ./src/components/os/app-modules.tsx:31:1)
+    at <unknown> (Error: (./src/components/os/app-modules.tsx:31:1)
+⨯ ./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  [90m29 |[0m   [33mYAxis[0m,
+  [90m30 |[0m } [36mfrom[0m [32m"recharts"[0m;
+[31m[1m>[0m [90m31 |[0m [36mimport[0m {
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m32 |[0m   [33mActivity[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m33 |[0m   [33mBraces[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m34 |[0m   [33mCalendarDays[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m35 |[0m   [33mCheckCircle2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m36 |[0m   [33mCircle[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m37 |[0m   [33mClock3[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m38 |[0m   [33mCode2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m39 |[0m   [33mDownload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m40 |[0m   [33mFile[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m41 |[0m   [33mFileImage[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m42 |[0m   [33mFileText[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m43 |[0m   [33mFolder[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m44 |[0m   [33mGithub[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m45 |[0m   [33mGitPullRequest[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m46 |[0m   [33mGrid2X2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m47 |[0m   [33mInbox[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m48 |[0m   [33mLayoutList[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m49 |[0m   [33mList[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m50 |[0m   [33mLoader2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m51 |[0m   [33mMoon[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m52 |[0m   [33mPaperclip[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m53 |[0m   [33mPlay[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m54 |[0m   [33mPlus[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m55 |[0m   [33mSearch[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m56 |[0m   [33mSend[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m57 |[0m   [33mSparkles[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m58 |[0m   [33mTable2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m59 |[0m   [33mTags[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m60 |[0m   [33mUpload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m61 |[0m   [33mWand2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m62 |[0m   [33mZap[0m,
+  [90m   |[0m [31m[1m^^^^^^[0m
+[31m[1m>[0m [90m63 |[0m   [33mTerminalSquare[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m64 |[0m } [36mfrom[0m [32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m65 |[0m [36mimport[0m {
+  [90m66 |[0m   heatmap,
+  [90m67 |[0m   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+
+./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  [90m29 |[0m   [33mYAxis[0m,
+  [90m30 |[0m } [36mfrom[0m [32m"recharts"[0m;
+[31m[1m>[0m [90m31 |[0m [36mimport[0m {
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m32 |[0m   [33mActivity[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m33 |[0m   [33mBraces[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m34 |[0m   [33mCalendarDays[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m35 |[0m   [33mCheckCircle2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m36 |[0m   [33mCircle[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m37 |[0m   [33mClock3[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m38 |[0m   [33mCode2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m39 |[0m   [33mDownload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m40 |[0m   [33mFile[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m41 |[0m   [33mFileImage[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m42 |[0m   [33mFileText[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m43 |[0m   [33mFolder[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m44 |[0m   [33mGithub[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m45 |[0m   [33mGitPullRequest[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m46 |[0m   [33mGrid2X2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m47 |[0m   [33mInbox[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m48 |[0m   [33mLayoutList[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m49 |[0m   [33mList[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m50 |[0m   [33mLoader2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m51 |[0m   [33mMoon[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m52 |[0m   [33mPaperclip[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m53 |[0m   [33mPlay[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m54 |[0m   [33mPlus[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m55 |[0m   [33mSearch[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m56 |[0m   [33mSend[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m57 |[0m   [33mSparkles[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m58 |[0m   [33mTable2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m59 |[0m   [33mTags[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m60 |[0m   [33mUpload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m61 |[0m   [33mWand2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m62 |[0m   [33mZap[0m,
+  [90m   |[0m [31m[1m^^^^^^[0m
+[31m[1m>[0m [90m63 |[0m   [33mTerminalSquare[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m64 |[0m } [36mfrom[0m [32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m65 |[0m [36mimport[0m {
+  [90m66 |[0m   heatmap,
+  [90m67 |[0m   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-ssr] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+ GET / 500 in 53ms (next.js: 39ms, application-code: 14ms)
+[browser] Uncaught Error: ./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  29 |   YAxis,
+  30 | } from "recharts";
+> 31 | import {
+     | ^^^^^^^
+> 32 |   Activity,
+     | ^^^^^^^^^^^
+> 33 |   Braces,
+     | ^^^^^^^^^
+> 34 |   CalendarDays,
+     | ^^^^^^^^^^^^^^^
+> 35 |   CheckCircle2,
+     | ^^^^^^^^^^^^^^^
+> 36 |   Circle,
+     | ^^^^^^^^^
+> 37 |   Clock3,
+     | ^^^^^^^^^
+> 38 |   Code2,
+     | ^^^^^^^^
+> 39 |   Download,
+     | ^^^^^^^^^^^
+> 40 |   File,
+     | ^^^^^^^
+> 41 |   FileImage,
+     | ^^^^^^^^^^^^
+> 42 |   FileText,
+     | ^^^^^^^^^^^
+> 43 |   Folder,
+     | ^^^^^^^^^
+> 44 |   Github,
+     | ^^^^^^^^^
+> 45 |   GitPullRequest,
+     | ^^^^^^^^^^^^^^^^^
+> 46 |   Grid2X2,
+     | ^^^^^^^^^^
+> 47 |   Inbox,
+     | ^^^^^^^^
+> 48 |   LayoutList,
+     | ^^^^^^^^^^^^^
+> 49 |   List,
+     | ^^^^^^^
+> 50 |   Loader2,
+     | ^^^^^^^^^^
+> 51 |   Moon,
+     | ^^^^^^^
+> 52 |   Paperclip,
+     | ^^^^^^^^^^^^
+> 53 |   Play,
+     | ^^^^^^^
+> 54 |   Plus,
+     | ^^^^^^^
+> 55 |   Search,
+     | ^^^^^^^^^
+> 56 |   Send,
+     | ^^^^^^^
+> 57 |   Sparkles,
+     | ^^^^^^^^^^^
+> 58 |   Table2,
+     | ^^^^^^^^^
+> 59 |   Tags,
+     | ^^^^^^^
+> 60 |   Upload,
+     | ^^^^^^^^^
+> 61 |   Wand2,
+     | ^^^^^^^^
+> 62 |   Zap,
+     | ^^^^^^
+> 63 |   TerminalSquare,
+     | ^^^^^^^^^^^^^^^^^
+> 64 | } from "lucide-react";
+     | ^^^^^^^^^^^^^^^^^^^^^^
+  65 | import {
+  66 |   heatmap,
+  67 |   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+    at <unknown> (Error: ./src/components/os/app-modules.tsx:31:1)
+    at <unknown> (Error: (./src/components/os/app-modules.tsx:31:1)
+⨯ ./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  [90m29 |[0m   [33mYAxis[0m,
+  [90m30 |[0m } [36mfrom[0m [32m"recharts"[0m;
+[31m[1m>[0m [90m31 |[0m [36mimport[0m {
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m32 |[0m   [33mActivity[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m33 |[0m   [33mBraces[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m34 |[0m   [33mCalendarDays[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m35 |[0m   [33mCheckCircle2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m36 |[0m   [33mCircle[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m37 |[0m   [33mClock3[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m38 |[0m   [33mCode2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m39 |[0m   [33mDownload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m40 |[0m   [33mFile[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m41 |[0m   [33mFileImage[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m42 |[0m   [33mFileText[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m43 |[0m   [33mFolder[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m44 |[0m   [33mGithub[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m45 |[0m   [33mGitPullRequest[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m46 |[0m   [33mGrid2X2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m47 |[0m   [33mInbox[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m48 |[0m   [33mLayoutList[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m49 |[0m   [33mList[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m50 |[0m   [33mLoader2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m51 |[0m   [33mMoon[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m52 |[0m   [33mPaperclip[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m53 |[0m   [33mPlay[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m54 |[0m   [33mPlus[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m55 |[0m   [33mSearch[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m56 |[0m   [33mSend[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m57 |[0m   [33mSparkles[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m58 |[0m   [33mTable2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m59 |[0m   [33mTags[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m60 |[0m   [33mUpload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m61 |[0m   [33mWand2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m62 |[0m   [33mZap[0m,
+  [90m   |[0m [31m[1m^^^^^^[0m
+[31m[1m>[0m [90m63 |[0m   [33mTerminalSquare[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m64 |[0m } [36mfrom[0m [32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m65 |[0m [36mimport[0m {
+  [90m66 |[0m   heatmap,
+  [90m67 |[0m   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+
+./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  [90m29 |[0m   [33mYAxis[0m,
+  [90m30 |[0m } [36mfrom[0m [32m"recharts"[0m;
+[31m[1m>[0m [90m31 |[0m [36mimport[0m {
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m32 |[0m   [33mActivity[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m33 |[0m   [33mBraces[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m34 |[0m   [33mCalendarDays[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m35 |[0m   [33mCheckCircle2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m36 |[0m   [33mCircle[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m37 |[0m   [33mClock3[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m38 |[0m   [33mCode2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m39 |[0m   [33mDownload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m40 |[0m   [33mFile[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m41 |[0m   [33mFileImage[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m42 |[0m   [33mFileText[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m43 |[0m   [33mFolder[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m44 |[0m   [33mGithub[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m45 |[0m   [33mGitPullRequest[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m46 |[0m   [33mGrid2X2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m47 |[0m   [33mInbox[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m48 |[0m   [33mLayoutList[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m49 |[0m   [33mList[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m50 |[0m   [33mLoader2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m51 |[0m   [33mMoon[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m52 |[0m   [33mPaperclip[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m53 |[0m   [33mPlay[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m54 |[0m   [33mPlus[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m55 |[0m   [33mSearch[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m56 |[0m   [33mSend[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m57 |[0m   [33mSparkles[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m58 |[0m   [33mTable2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m59 |[0m   [33mTags[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m60 |[0m   [33mUpload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m61 |[0m   [33mWand2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m62 |[0m   [33mZap[0m,
+  [90m   |[0m [31m[1m^^^^^^[0m
+[31m[1m>[0m [90m63 |[0m   [33mTerminalSquare[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m64 |[0m } [36mfrom[0m [32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m65 |[0m [36mimport[0m {
+  [90m66 |[0m   heatmap,
+  [90m67 |[0m   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-ssr] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+ GET / 500 in 60ms (next.js: 44ms, application-code: 17ms)
+[browser] Uncaught Error: ./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  29 |   YAxis,
+  30 | } from "recharts";
+> 31 | import {
+     | ^^^^^^^
+> 32 |   Activity,
+     | ^^^^^^^^^^^
+> 33 |   Braces,
+     | ^^^^^^^^^
+> 34 |   CalendarDays,
+     | ^^^^^^^^^^^^^^^
+> 35 |   CheckCircle2,
+     | ^^^^^^^^^^^^^^^
+> 36 |   Circle,
+     | ^^^^^^^^^
+> 37 |   Clock3,
+     | ^^^^^^^^^
+> 38 |   Code2,
+     | ^^^^^^^^
+> 39 |   Download,
+     | ^^^^^^^^^^^
+> 40 |   File,
+     | ^^^^^^^
+> 41 |   FileImage,
+     | ^^^^^^^^^^^^
+> 42 |   FileText,
+     | ^^^^^^^^^^^
+> 43 |   Folder,
+     | ^^^^^^^^^
+> 44 |   Github,
+     | ^^^^^^^^^
+> 45 |   GitPullRequest,
+     | ^^^^^^^^^^^^^^^^^
+> 46 |   Grid2X2,
+     | ^^^^^^^^^^
+> 47 |   Inbox,
+     | ^^^^^^^^
+> 48 |   LayoutList,
+     | ^^^^^^^^^^^^^
+> 49 |   List,
+     | ^^^^^^^
+> 50 |   Loader2,
+     | ^^^^^^^^^^
+> 51 |   Moon,
+     | ^^^^^^^
+> 52 |   Paperclip,
+     | ^^^^^^^^^^^^
+> 53 |   Play,
+     | ^^^^^^^
+> 54 |   Plus,
+     | ^^^^^^^
+> 55 |   Search,
+     | ^^^^^^^^^
+> 56 |   Send,
+     | ^^^^^^^
+> 57 |   Sparkles,
+     | ^^^^^^^^^^^
+> 58 |   Table2,
+     | ^^^^^^^^^
+> 59 |   Tags,
+     | ^^^^^^^
+> 60 |   Upload,
+     | ^^^^^^^^^
+> 61 |   Wand2,
+     | ^^^^^^^^
+> 62 |   Zap,
+     | ^^^^^^
+> 63 |   TerminalSquare,
+     | ^^^^^^^^^^^^^^^^^
+> 64 | } from "lucide-react";
+     | ^^^^^^^^^^^^^^^^^^^^^^
+  65 | import {
+  66 |   heatmap,
+  67 |   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+    at <unknown> (Error: ./src/components/os/app-modules.tsx:31:1)
+    at <unknown> (Error: (./src/components/os/app-modules.tsx:31:1)
+⨯ ./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  [90m29 |[0m   [33mYAxis[0m,
+  [90m30 |[0m } [36mfrom[0m [32m"recharts"[0m;
+[31m[1m>[0m [90m31 |[0m [36mimport[0m {
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m32 |[0m   [33mActivity[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m33 |[0m   [33mBraces[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m34 |[0m   [33mCalendarDays[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m35 |[0m   [33mCheckCircle2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m36 |[0m   [33mCircle[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m37 |[0m   [33mClock3[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m38 |[0m   [33mCode2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m39 |[0m   [33mDownload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m40 |[0m   [33mFile[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m41 |[0m   [33mFileImage[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m42 |[0m   [33mFileText[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m43 |[0m   [33mFolder[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m44 |[0m   [33mGithub[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m45 |[0m   [33mGitPullRequest[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m46 |[0m   [33mGrid2X2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m47 |[0m   [33mInbox[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m48 |[0m   [33mLayoutList[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m49 |[0m   [33mList[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m50 |[0m   [33mLoader2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m51 |[0m   [33mMoon[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m52 |[0m   [33mPaperclip[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m53 |[0m   [33mPlay[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m54 |[0m   [33mPlus[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m55 |[0m   [33mSearch[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m56 |[0m   [33mSend[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m57 |[0m   [33mSparkles[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m58 |[0m   [33mTable2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m59 |[0m   [33mTags[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m60 |[0m   [33mUpload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m61 |[0m   [33mWand2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m62 |[0m   [33mZap[0m,
+  [90m   |[0m [31m[1m^^^^^^[0m
+[31m[1m>[0m [90m63 |[0m   [33mTerminalSquare[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m64 |[0m } [36mfrom[0m [32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m65 |[0m [36mimport[0m {
+  [90m66 |[0m   heatmap,
+  [90m67 |[0m   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+
+./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  [90m29 |[0m   [33mYAxis[0m,
+  [90m30 |[0m } [36mfrom[0m [32m"recharts"[0m;
+[31m[1m>[0m [90m31 |[0m [36mimport[0m {
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m32 |[0m   [33mActivity[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m33 |[0m   [33mBraces[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m34 |[0m   [33mCalendarDays[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m35 |[0m   [33mCheckCircle2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m36 |[0m   [33mCircle[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m37 |[0m   [33mClock3[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m38 |[0m   [33mCode2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m39 |[0m   [33mDownload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m40 |[0m   [33mFile[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m41 |[0m   [33mFileImage[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m42 |[0m   [33mFileText[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m43 |[0m   [33mFolder[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m44 |[0m   [33mGithub[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m45 |[0m   [33mGitPullRequest[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m46 |[0m   [33mGrid2X2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m47 |[0m   [33mInbox[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m48 |[0m   [33mLayoutList[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m49 |[0m   [33mList[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m50 |[0m   [33mLoader2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m51 |[0m   [33mMoon[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m52 |[0m   [33mPaperclip[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m53 |[0m   [33mPlay[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m54 |[0m   [33mPlus[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m55 |[0m   [33mSearch[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m56 |[0m   [33mSend[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m57 |[0m   [33mSparkles[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m58 |[0m   [33mTable2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m59 |[0m   [33mTags[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m60 |[0m   [33mUpload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m61 |[0m   [33mWand2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m62 |[0m   [33mZap[0m,
+  [90m   |[0m [31m[1m^^^^^^[0m
+[31m[1m>[0m [90m63 |[0m   [33mTerminalSquare[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m64 |[0m } [36mfrom[0m [32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m65 |[0m [36mimport[0m {
+  [90m66 |[0m   heatmap,
+  [90m67 |[0m   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-ssr] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+ GET / 500 in 43ms (next.js: 35ms, application-code: 7ms)
+[browser] Uncaught Error: ./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  29 |   YAxis,
+  30 | } from "recharts";
+> 31 | import {
+     | ^^^^^^^
+> 32 |   Activity,
+     | ^^^^^^^^^^^
+> 33 |   Braces,
+     | ^^^^^^^^^
+> 34 |   CalendarDays,
+     | ^^^^^^^^^^^^^^^
+> 35 |   CheckCircle2,
+     | ^^^^^^^^^^^^^^^
+> 36 |   Circle,
+     | ^^^^^^^^^
+> 37 |   Clock3,
+     | ^^^^^^^^^
+> 38 |   Code2,
+     | ^^^^^^^^
+> 39 |   Download,
+     | ^^^^^^^^^^^
+> 40 |   File,
+     | ^^^^^^^
+> 41 |   FileImage,
+     | ^^^^^^^^^^^^
+> 42 |   FileText,
+     | ^^^^^^^^^^^
+> 43 |   Folder,
+     | ^^^^^^^^^
+> 44 |   Github,
+     | ^^^^^^^^^
+> 45 |   GitPullRequest,
+     | ^^^^^^^^^^^^^^^^^
+> 46 |   Grid2X2,
+     | ^^^^^^^^^^
+> 47 |   Inbox,
+     | ^^^^^^^^
+> 48 |   LayoutList,
+     | ^^^^^^^^^^^^^
+> 49 |   List,
+     | ^^^^^^^
+> 50 |   Loader2,
+     | ^^^^^^^^^^
+> 51 |   Moon,
+     | ^^^^^^^
+> 52 |   Paperclip,
+     | ^^^^^^^^^^^^
+> 53 |   Play,
+     | ^^^^^^^
+> 54 |   Plus,
+     | ^^^^^^^
+> 55 |   Search,
+     | ^^^^^^^^^
+> 56 |   Send,
+     | ^^^^^^^
+> 57 |   Sparkles,
+     | ^^^^^^^^^^^
+> 58 |   Table2,
+     | ^^^^^^^^^
+> 59 |   Tags,
+     | ^^^^^^^
+> 60 |   Upload,
+     | ^^^^^^^^^
+> 61 |   Wand2,
+     | ^^^^^^^^
+> 62 |   Zap,
+     | ^^^^^^
+> 63 |   TerminalSquare,
+     | ^^^^^^^^^^^^^^^^^
+> 64 | } from "lucide-react";
+     | ^^^^^^^^^^^^^^^^^^^^^^
+  65 | import {
+  66 |   heatmap,
+  67 |   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+    at <unknown> (Error: ./src/components/os/app-modules.tsx:31:1)
+    at <unknown> (Error: (./src/components/os/app-modules.tsx:31:1)
+⨯ ./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  [90m29 |[0m   [33mYAxis[0m,
+  [90m30 |[0m } [36mfrom[0m [32m"recharts"[0m;
+[31m[1m>[0m [90m31 |[0m [36mimport[0m {
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m32 |[0m   [33mActivity[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m33 |[0m   [33mBraces[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m34 |[0m   [33mCalendarDays[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m35 |[0m   [33mCheckCircle2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m36 |[0m   [33mCircle[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m37 |[0m   [33mClock3[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m38 |[0m   [33mCode2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m39 |[0m   [33mDownload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m40 |[0m   [33mFile[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m41 |[0m   [33mFileImage[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m42 |[0m   [33mFileText[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m43 |[0m   [33mFolder[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m44 |[0m   [33mGithub[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m45 |[0m   [33mGitPullRequest[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m46 |[0m   [33mGrid2X2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m47 |[0m   [33mInbox[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m48 |[0m   [33mLayoutList[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m49 |[0m   [33mList[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m50 |[0m   [33mLoader2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m51 |[0m   [33mMoon[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m52 |[0m   [33mPaperclip[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m53 |[0m   [33mPlay[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m54 |[0m   [33mPlus[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m55 |[0m   [33mSearch[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m56 |[0m   [33mSend[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m57 |[0m   [33mSparkles[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m58 |[0m   [33mTable2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m59 |[0m   [33mTags[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m60 |[0m   [33mUpload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m61 |[0m   [33mWand2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m62 |[0m   [33mZap[0m,
+  [90m   |[0m [31m[1m^^^^^^[0m
+[31m[1m>[0m [90m63 |[0m   [33mTerminalSquare[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m64 |[0m } [36mfrom[0m [32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m65 |[0m [36mimport[0m {
+  [90m66 |[0m   heatmap,
+  [90m67 |[0m   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+
+./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  [90m29 |[0m   [33mYAxis[0m,
+  [90m30 |[0m } [36mfrom[0m [32m"recharts"[0m;
+[31m[1m>[0m [90m31 |[0m [36mimport[0m {
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m32 |[0m   [33mActivity[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m33 |[0m   [33mBraces[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m34 |[0m   [33mCalendarDays[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m35 |[0m   [33mCheckCircle2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m36 |[0m   [33mCircle[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m37 |[0m   [33mClock3[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m38 |[0m   [33mCode2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m39 |[0m   [33mDownload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m40 |[0m   [33mFile[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m41 |[0m   [33mFileImage[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m42 |[0m   [33mFileText[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m43 |[0m   [33mFolder[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m44 |[0m   [33mGithub[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m45 |[0m   [33mGitPullRequest[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m46 |[0m   [33mGrid2X2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m47 |[0m   [33mInbox[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m48 |[0m   [33mLayoutList[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m49 |[0m   [33mList[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m50 |[0m   [33mLoader2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m51 |[0m   [33mMoon[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m52 |[0m   [33mPaperclip[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m53 |[0m   [33mPlay[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m54 |[0m   [33mPlus[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m55 |[0m   [33mSearch[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m56 |[0m   [33mSend[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m57 |[0m   [33mSparkles[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m58 |[0m   [33mTable2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m59 |[0m   [33mTags[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m60 |[0m   [33mUpload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m61 |[0m   [33mWand2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m62 |[0m   [33mZap[0m,
+  [90m   |[0m [31m[1m^^^^^^[0m
+[31m[1m>[0m [90m63 |[0m   [33mTerminalSquare[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m64 |[0m } [36mfrom[0m [32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m65 |[0m [36mimport[0m {
+  [90m66 |[0m   heatmap,
+  [90m67 |[0m   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-ssr] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+ GET / 500 in 37ms (next.js: 20ms, application-code: 17ms)
+[browser] Uncaught Error: ./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  29 |   YAxis,
+  30 | } from "recharts";
+> 31 | import {
+     | ^^^^^^^
+> 32 |   Activity,
+     | ^^^^^^^^^^^
+> 33 |   Braces,
+     | ^^^^^^^^^
+> 34 |   CalendarDays,
+     | ^^^^^^^^^^^^^^^
+> 35 |   CheckCircle2,
+     | ^^^^^^^^^^^^^^^
+> 36 |   Circle,
+     | ^^^^^^^^^
+> 37 |   Clock3,
+     | ^^^^^^^^^
+> 38 |   Code2,
+     | ^^^^^^^^
+> 39 |   Download,
+     | ^^^^^^^^^^^
+> 40 |   File,
+     | ^^^^^^^
+> 41 |   FileImage,
+     | ^^^^^^^^^^^^
+> 42 |   FileText,
+     | ^^^^^^^^^^^
+> 43 |   Folder,
+     | ^^^^^^^^^
+> 44 |   Github,
+     | ^^^^^^^^^
+> 45 |   GitPullRequest,
+     | ^^^^^^^^^^^^^^^^^
+> 46 |   Grid2X2,
+     | ^^^^^^^^^^
+> 47 |   Inbox,
+     | ^^^^^^^^
+> 48 |   LayoutList,
+     | ^^^^^^^^^^^^^
+> 49 |   List,
+     | ^^^^^^^
+> 50 |   Loader2,
+     | ^^^^^^^^^^
+> 51 |   Moon,
+     | ^^^^^^^
+> 52 |   Paperclip,
+     | ^^^^^^^^^^^^
+> 53 |   Play,
+     | ^^^^^^^
+> 54 |   Plus,
+     | ^^^^^^^
+> 55 |   Search,
+     | ^^^^^^^^^
+> 56 |   Send,
+     | ^^^^^^^
+> 57 |   Sparkles,
+     | ^^^^^^^^^^^
+> 58 |   Table2,
+     | ^^^^^^^^^
+> 59 |   Tags,
+     | ^^^^^^^
+> 60 |   Upload,
+     | ^^^^^^^^^
+> 61 |   Wand2,
+     | ^^^^^^^^
+> 62 |   Zap,
+     | ^^^^^^
+> 63 |   TerminalSquare,
+     | ^^^^^^^^^^^^^^^^^
+> 64 | } from "lucide-react";
+     | ^^^^^^^^^^^^^^^^^^^^^^
+  65 | import {
+  66 |   heatmap,
+  67 |   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+    at <unknown> (Error: ./src/components/os/app-modules.tsx:31:1)
+    at <unknown> (Error: (./src/components/os/app-modules.tsx:31:1)
+[browser] ./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  29 |   YAxis,
+  30 | } from "recharts";
+> 31 | import {
+     | ^^^^^^^
+> 32 |   Activity,
+     | ^^^^^^^^^^^
+> 33 |   Braces,
+     | ^^^^^^^^^
+> 34 |   CalendarDays,
+     | ^^^^^^^^^^^^^^^
+> 35 |   CheckCircle2,
+     | ^^^^^^^^^^^^^^^
+> 36 |   Circle,
+     | ^^^^^^^^^
+> 37 |   Clock3,
+     | ^^^^^^^^^
+> 38 |   Code2,
+     | ^^^^^^^^
+> 39 |   Download,
+     | ^^^^^^^^^^^
+> 40 |   File,
+     | ^^^^^^^
+> 41 |   FileImage,
+     | ^^^^^^^^^^^^
+> 42 |   FileText,
+     | ^^^^^^^^^^^
+> 43 |   Folder,
+     | ^^^^^^^^^
+> 44 |   Github,
+     | ^^^^^^^^^
+> 45 |   GitPullRequest,
+     | ^^^^^^^^^^^^^^^^^
+> 46 |   Grid2X2,
+     | ^^^^^^^^^^
+> 47 |   Inbox,
+     | ^^^^^^^^
+> 48 |   LayoutList,
+     | ^^^^^^^^^^^^^
+> 49 |   List,
+     | ^^^^^^^
+> 50 |   Loader2,
+     | ^^^^^^^^^^
+> 51 |   Moon,
+     | ^^^^^^^
+> 52 |   Paperclip,
+     | ^^^^^^^^^^^^
+> 53 |   Play,
+     | ^^^^^^^
+> 54 |   Plus,
+     | ^^^^^^^
+> 55 |   Search,
+     | ^^^^^^^^^
+> 56 |   Send,
+     | ^^^^^^^
+> 57 |   Sparkles,
+     | ^^^^^^^^^^^
+> 58 |   Table2,
+     | ^^^^^^^^^
+> 59 |   Tags,
+     | ^^^^^^^
+> 60 |   Upload,
+     | ^^^^^^^^^
+> 61 |   Wand2,
+     | ^^^^^^^^
+> 62 |   Zap,
+     | ^^^^^^
+> 63 |   TerminalSquare,
+     | ^^^^^^^^^^^^^^^^^
+> 64 | } from "lucide-react";
+     | ^^^^^^^^^^^^^^^^^^^^^^
+  65 | import {
+  66 |   heatmap,
+  67 |   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component] 
+[browser] ./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  29 |   YAxis,
+  30 | } from "recharts";
+> 31 | import {
+     | ^^^^^^^
+> 32 |   Activity,
+     | ^^^^^^^^^^^
+> 33 |   Braces,
+     | ^^^^^^^^^
+> 34 |   CalendarDays,
+     | ^^^^^^^^^^^^^^^
+> 35 |   CheckCircle2,
+     | ^^^^^^^^^^^^^^^
+> 36 |   Circle,
+     | ^^^^^^^^^
+> 37 |   Clock3,
+     | ^^^^^^^^^
+> 38 |   Code2,
+     | ^^^^^^^^
+> 39 |   Download,
+     | ^^^^^^^^^^^
+> 40 |   File,
+     | ^^^^^^^
+> 41 |   FileImage,
+     | ^^^^^^^^^^^^
+> 42 |   FileText,
+     | ^^^^^^^^^^^
+> 43 |   Folder,
+     | ^^^^^^^^^
+> 44 |   Github,
+     | ^^^^^^^^^
+> 45 |   GitPullRequest,
+     | ^^^^^^^^^^^^^^^^^
+> 46 |   Grid2X2,
+     | ^^^^^^^^^^
+> 47 |   Inbox,
+     | ^^^^^^^^
+> 48 |   LayoutList,
+     | ^^^^^^^^^^^^^
+> 49 |   List,
+     | ^^^^^^^
+> 50 |   Loader2,
+     | ^^^^^^^^^^
+> 51 |   Moon,
+     | ^^^^^^^
+> 52 |   Paperclip,
+     | ^^^^^^^^^^^^
+> 53 |   Play,
+     | ^^^^^^^
+> 54 |   Plus,
+     | ^^^^^^^
+> 55 |   Search,
+     | ^^^^^^^^^
+> 56 |   Send,
+     | ^^^^^^^
+> 57 |   Sparkles,
+     | ^^^^^^^^^^^
+> 58 |   Table2,
+     | ^^^^^^^^^
+> 59 |   Tags,
+     | ^^^^^^^
+> 60 |   Upload,
+     | ^^^^^^^^^
+> 61 |   Wand2,
+     | ^^^^^^^^
+> 62 |   Zap,
+     | ^^^^^^
+> 63 |   TerminalSquare,
+     | ^^^^^^^^^^^^^^^^^
+> 64 | } from "lucide-react";
+     | ^^^^^^^^^^^^^^^^^^^^^^
+  65 | import {
+  66 |   heatmap,
+  67 |   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-ssr] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component] 
+[browser] ./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  29 |   YAxis,
+  30 | } from "recharts";
+> 31 | import {
+     | ^^^^^^^
+> 32 |   Activity,
+     | ^^^^^^^^^^^
+> 33 |   Braces,
+     | ^^^^^^^^^
+> 34 |   CalendarDays,
+     | ^^^^^^^^^^^^^^^
+> 35 |   CheckCircle2,
+     | ^^^^^^^^^^^^^^^
+> 36 |   Circle,
+     | ^^^^^^^^^
+> 37 |   Clock3,
+     | ^^^^^^^^^
+> 38 |   Code2,
+     | ^^^^^^^^
+> 39 |   Download,
+     | ^^^^^^^^^^^
+> 40 |   File,
+     | ^^^^^^^
+> 41 |   FileImage,
+     | ^^^^^^^^^^^^
+> 42 |   FileText,
+     | ^^^^^^^^^^^
+> 43 |   Folder,
+     | ^^^^^^^^^
+> 44 |   Github,
+     | ^^^^^^^^^
+> 45 |   GitPullRequest,
+     | ^^^^^^^^^^^^^^^^^
+> 46 |   Grid2X2,
+     | ^^^^^^^^^^
+> 47 |   Inbox,
+     | ^^^^^^^^
+> 48 |   LayoutList,
+     | ^^^^^^^^^^^^^
+> 49 |   List,
+     | ^^^^^^^
+> 50 |   Loader2,
+     | ^^^^^^^^^^
+> 51 |   Moon,
+     | ^^^^^^^
+> 52 |   Paperclip,
+     | ^^^^^^^^^^^^
+> 53 |   Play,
+     | ^^^^^^^
+> 54 |   Plus,
+     | ^^^^^^^
+> 55 |   Search,
+     | ^^^^^^^^^
+> 56 |   Send,
+     | ^^^^^^^
+> 57 |   Sparkles,
+     | ^^^^^^^^^^^
+> 58 |   Table2,
+     | ^^^^^^^^^
+> 59 |   Tags,
+     | ^^^^^^^
+> 60 |   Upload,
+     | ^^^^^^^^^
+> 61 |   Wand2,
+     | ^^^^^^^^
+> 62 |   Zap,
+     | ^^^^^^
+> 63 |   TerminalSquare,
+     | ^^^^^^^^^^^^^^^^^
+> 64 | } from "lucide-react";
+     | ^^^^^^^^^^^^^^^^^^^^^^
+  65 | import {
+  66 |   heatmap,
+  67 |   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component] 
+[browser] ./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  29 |   YAxis,
+  30 | } from "recharts";
+> 31 | import {
+     | ^^^^^^^
+> 32 |   Activity,
+     | ^^^^^^^^^^^
+> 33 |   Braces,
+     | ^^^^^^^^^
+> 34 |   CalendarDays,
+     | ^^^^^^^^^^^^^^^
+> 35 |   CheckCircle2,
+     | ^^^^^^^^^^^^^^^
+> 36 |   Circle,
+     | ^^^^^^^^^
+> 37 |   Clock3,
+     | ^^^^^^^^^
+> 38 |   Code2,
+     | ^^^^^^^^
+> 39 |   Download,
+     | ^^^^^^^^^^^
+> 40 |   File,
+     | ^^^^^^^
+> 41 |   FileImage,
+     | ^^^^^^^^^^^^
+> 42 |   FileText,
+     | ^^^^^^^^^^^
+> 43 |   Folder,
+     | ^^^^^^^^^
+> 44 |   Github,
+     | ^^^^^^^^^
+> 45 |   GitPullRequest,
+     | ^^^^^^^^^^^^^^^^^
+> 46 |   Grid2X2,
+     | ^^^^^^^^^^
+> 47 |   Inbox,
+     | ^^^^^^^^
+> 48 |   LayoutList,
+     | ^^^^^^^^^^^^^
+> 49 |   List,
+     | ^^^^^^^
+> 50 |   Loader2,
+     | ^^^^^^^^^^
+> 51 |   Moon,
+     | ^^^^^^^
+> 52 |   Paperclip,
+     | ^^^^^^^^^^^^
+> 53 |   Play,
+     | ^^^^^^^
+> 54 |   Plus,
+     | ^^^^^^^
+> 55 |   Search,
+     | ^^^^^^^^^
+> 56 |   Send,
+     | ^^^^^^^
+> 57 |   Sparkles,
+     | ^^^^^^^^^^^
+> 58 |   Table2,
+     | ^^^^^^^^^
+> 59 |   Tags,
+     | ^^^^^^^
+> 60 |   Upload,
+     | ^^^^^^^^^
+> 61 |   Wand2,
+     | ^^^^^^^^
+> 62 |   Zap,
+     | ^^^^^^
+> 63 |   TerminalSquare,
+     | ^^^^^^^^^^^^^^^^^
+> 64 | } from "lucide-react";
+     | ^^^^^^^^^^^^^^^^^^^^^^
+  65 | import {
+  66 |   heatmap,
+  67 |   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-ssr] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component] 
+[browser] ./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  29 |   YAxis,
+  30 | } from "recharts";
+> 31 | import {
+     | ^^^^^^^
+> 32 |   Activity,
+     | ^^^^^^^^^^^
+> 33 |   Braces,
+     | ^^^^^^^^^
+> 34 |   CalendarDays,
+     | ^^^^^^^^^^^^^^^
+> 35 |   CheckCircle2,
+     | ^^^^^^^^^^^^^^^
+> 36 |   Circle,
+     | ^^^^^^^^^
+> 37 |   Clock3,
+     | ^^^^^^^^^
+> 38 |   Code2,
+     | ^^^^^^^^
+> 39 |   Download,
+     | ^^^^^^^^^^^
+> 40 |   File,
+     | ^^^^^^^
+> 41 |   FileImage,
+     | ^^^^^^^^^^^^
+> 42 |   FileText,
+     | ^^^^^^^^^^^
+> 43 |   Folder,
+     | ^^^^^^^^^
+> 44 |   Github,
+     | ^^^^^^^^^
+> 45 |   GitPullRequest,
+     | ^^^^^^^^^^^^^^^^^
+> 46 |   Grid2X2,
+     | ^^^^^^^^^^
+> 47 |   Inbox,
+     | ^^^^^^^^
+> 48 |   LayoutList,
+     | ^^^^^^^^^^^^^
+> 49 |   List,
+     | ^^^^^^^
+> 50 |   Loader2,
+     | ^^^^^^^^^^
+> 51 |   Moon,
+     | ^^^^^^^
+> 52 |   Paperclip,
+     | ^^^^^^^^^^^^
+> 53 |   Play,
+     | ^^^^^^^
+> 54 |   Plus,
+     | ^^^^^^^
+> 55 |   Search,
+     | ^^^^^^^^^
+> 56 |   Send,
+     | ^^^^^^^
+> 57 |   Sparkles,
+     | ^^^^^^^^^^^
+> 58 |   Table2,
+     | ^^^^^^^^^
+> 59 |   Tags,
+     | ^^^^^^^
+> 60 |   Upload,
+     | ^^^^^^^^^
+> 61 |   Wand2,
+     | ^^^^^^^^
+> 62 |   Zap,
+     | ^^^^^^
+> 63 |   TerminalSquare,
+     | ^^^^^^^^^^^^^^^^^
+> 64 | } from "lucide-react";
+     | ^^^^^^^^^^^^^^^^^^^^^^
+  65 | import {
+  66 |   heatmap,
+  67 |   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component] 
+[browser] ./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  29 |   YAxis,
+  30 | } from "recharts";
+> 31 | import {
+     | ^^^^^^^
+> 32 |   Activity,
+     | ^^^^^^^^^^^
+> 33 |   Braces,
+     | ^^^^^^^^^
+> 34 |   CalendarDays,
+     | ^^^^^^^^^^^^^^^
+> 35 |   CheckCircle2,
+     | ^^^^^^^^^^^^^^^
+> 36 |   Circle,
+     | ^^^^^^^^^
+> 37 |   Clock3,
+     | ^^^^^^^^^
+> 38 |   Code2,
+     | ^^^^^^^^
+> 39 |   Download,
+     | ^^^^^^^^^^^
+> 40 |   File,
+     | ^^^^^^^
+> 41 |   FileImage,
+     | ^^^^^^^^^^^^
+> 42 |   FileText,
+     | ^^^^^^^^^^^
+> 43 |   Folder,
+     | ^^^^^^^^^
+> 44 |   Github,
+     | ^^^^^^^^^
+> 45 |   GitPullRequest,
+     | ^^^^^^^^^^^^^^^^^
+> 46 |   Grid2X2,
+     | ^^^^^^^^^^
+> 47 |   Inbox,
+     | ^^^^^^^^
+> 48 |   LayoutList,
+     | ^^^^^^^^^^^^^
+> 49 |   List,
+     | ^^^^^^^
+> 50 |   Loader2,
+     | ^^^^^^^^^^
+> 51 |   Moon,
+     | ^^^^^^^
+> 52 |   Paperclip,
+     | ^^^^^^^^^^^^
+> 53 |   Play,
+     | ^^^^^^^
+> 54 |   Plus,
+     | ^^^^^^^
+> 55 |   Search,
+     | ^^^^^^^^^
+> 56 |   Send,
+     | ^^^^^^^
+> 57 |   Sparkles,
+     | ^^^^^^^^^^^
+> 58 |   Table2,
+     | ^^^^^^^^^
+> 59 |   Tags,
+     | ^^^^^^^
+> 60 |   Upload,
+     | ^^^^^^^^^
+> 61 |   Wand2,
+     | ^^^^^^^^
+> 62 |   Zap,
+     | ^^^^^^
+> 63 |   TerminalSquare,
+     | ^^^^^^^^^^^^^^^^^
+> 64 | } from "lucide-react";
+     | ^^^^^^^^^^^^^^^^^^^^^^
+  65 | import {
+  66 |   heatmap,
+  67 |   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-ssr] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component] 
+⨯ ./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  [90m29 |[0m   [33mYAxis[0m,
+  [90m30 |[0m } [36mfrom[0m [32m"recharts"[0m;
+[31m[1m>[0m [90m31 |[0m [36mimport[0m {
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m32 |[0m   [33mActivity[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m33 |[0m   [33mBraces[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m34 |[0m   [33mCalendarDays[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m35 |[0m   [33mCheckCircle2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m36 |[0m   [33mCircle[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m37 |[0m   [33mClock3[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m38 |[0m   [33mCode2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m39 |[0m   [33mDownload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m40 |[0m   [33mFile[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m41 |[0m   [33mFileImage[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m42 |[0m   [33mFileText[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m43 |[0m   [33mFolder[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m44 |[0m   [33mGithub[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m45 |[0m   [33mGitPullRequest[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m46 |[0m   [33mGrid2X2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m47 |[0m   [33mInbox[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m48 |[0m   [33mLayoutList[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m49 |[0m   [33mList[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m50 |[0m   [33mLoader2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m51 |[0m   [33mMoon[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m52 |[0m   [33mPaperclip[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m53 |[0m   [33mPlay[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m54 |[0m   [33mPlus[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m55 |[0m   [33mSearch[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m56 |[0m   [33mSend[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m57 |[0m   [33mSparkles[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m58 |[0m   [33mTable2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m59 |[0m   [33mTags[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m60 |[0m   [33mUpload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m61 |[0m   [33mWand2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m62 |[0m   [33mZap[0m,
+  [90m   |[0m [31m[1m^^^^^^[0m
+[31m[1m>[0m [90m63 |[0m   [33mTerminalSquare[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m64 |[0m } [36mfrom[0m [32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m65 |[0m [36mimport[0m {
+  [90m66 |[0m   heatmap,
+  [90m67 |[0m   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+
+./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  [90m29 |[0m   [33mYAxis[0m,
+  [90m30 |[0m } [36mfrom[0m [32m"recharts"[0m;
+[31m[1m>[0m [90m31 |[0m [36mimport[0m {
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m32 |[0m   [33mActivity[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m33 |[0m   [33mBraces[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m34 |[0m   [33mCalendarDays[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m35 |[0m   [33mCheckCircle2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m36 |[0m   [33mCircle[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m37 |[0m   [33mClock3[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m38 |[0m   [33mCode2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m39 |[0m   [33mDownload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m40 |[0m   [33mFile[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m41 |[0m   [33mFileImage[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m42 |[0m   [33mFileText[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m43 |[0m   [33mFolder[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m44 |[0m   [33mGithub[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m45 |[0m   [33mGitPullRequest[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m46 |[0m   [33mGrid2X2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m47 |[0m   [33mInbox[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m48 |[0m   [33mLayoutList[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m49 |[0m   [33mList[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m50 |[0m   [33mLoader2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m51 |[0m   [33mMoon[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m52 |[0m   [33mPaperclip[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m53 |[0m   [33mPlay[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m54 |[0m   [33mPlus[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m55 |[0m   [33mSearch[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m56 |[0m   [33mSend[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m57 |[0m   [33mSparkles[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m58 |[0m   [33mTable2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m59 |[0m   [33mTags[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m60 |[0m   [33mUpload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m61 |[0m   [33mWand2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m62 |[0m   [33mZap[0m,
+  [90m   |[0m [31m[1m^^^^^^[0m
+[31m[1m>[0m [90m63 |[0m   [33mTerminalSquare[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m64 |[0m } [36mfrom[0m [32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m65 |[0m [36mimport[0m {
+  [90m66 |[0m   heatmap,
+  [90m67 |[0m   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-ssr] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+ GET / 500 in 60ms (next.js: 48ms, application-code: 12ms)
+[browser] Uncaught Error: ./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  29 |   YAxis,
+  30 | } from "recharts";
+> 31 | import {
+     | ^^^^^^^
+> 32 |   Activity,
+     | ^^^^^^^^^^^
+> 33 |   Braces,
+     | ^^^^^^^^^
+> 34 |   CalendarDays,
+     | ^^^^^^^^^^^^^^^
+> 35 |   CheckCircle2,
+     | ^^^^^^^^^^^^^^^
+> 36 |   Circle,
+     | ^^^^^^^^^
+> 37 |   Clock3,
+     | ^^^^^^^^^
+> 38 |   Code2,
+     | ^^^^^^^^
+> 39 |   Download,
+     | ^^^^^^^^^^^
+> 40 |   File,
+     | ^^^^^^^
+> 41 |   FileImage,
+     | ^^^^^^^^^^^^
+> 42 |   FileText,
+     | ^^^^^^^^^^^
+> 43 |   Folder,
+     | ^^^^^^^^^
+> 44 |   Github,
+     | ^^^^^^^^^
+> 45 |   GitPullRequest,
+     | ^^^^^^^^^^^^^^^^^
+> 46 |   Grid2X2,
+     | ^^^^^^^^^^
+> 47 |   Inbox,
+     | ^^^^^^^^
+> 48 |   LayoutList,
+     | ^^^^^^^^^^^^^
+> 49 |   List,
+     | ^^^^^^^
+> 50 |   Loader2,
+     | ^^^^^^^^^^
+> 51 |   Moon,
+     | ^^^^^^^
+> 52 |   Paperclip,
+     | ^^^^^^^^^^^^
+> 53 |   Play,
+     | ^^^^^^^
+> 54 |   Plus,
+     | ^^^^^^^
+> 55 |   Search,
+     | ^^^^^^^^^
+> 56 |   Send,
+     | ^^^^^^^
+> 57 |   Sparkles,
+     | ^^^^^^^^^^^
+> 58 |   Table2,
+     | ^^^^^^^^^
+> 59 |   Tags,
+     | ^^^^^^^
+> 60 |   Upload,
+     | ^^^^^^^^^
+> 61 |   Wand2,
+     | ^^^^^^^^
+> 62 |   Zap,
+     | ^^^^^^
+> 63 |   TerminalSquare,
+     | ^^^^^^^^^^^^^^^^^
+> 64 | } from "lucide-react";
+     | ^^^^^^^^^^^^^^^^^^^^^^
+  65 | import {
+  66 |   heatmap,
+  67 |   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+    at <unknown> (Error: ./src/components/os/app-modules.tsx:31:1)
+    at <unknown> (Error: (./src/components/os/app-modules.tsx:31:1)
+  Reload env: .env
+⨯ ./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  [90m29 |[0m   [33mYAxis[0m,
+  [90m30 |[0m } [36mfrom[0m [32m"recharts"[0m;
+[31m[1m>[0m [90m31 |[0m [36mimport[0m {
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m32 |[0m   [33mActivity[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m33 |[0m   [33mBraces[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m34 |[0m   [33mCalendarDays[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m35 |[0m   [33mCheckCircle2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m36 |[0m   [33mCircle[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m37 |[0m   [33mClock3[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m38 |[0m   [33mCode2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m39 |[0m   [33mDownload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m40 |[0m   [33mFile[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m41 |[0m   [33mFileImage[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m42 |[0m   [33mFileText[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m43 |[0m   [33mFolder[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m44 |[0m   [33mGithub[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m45 |[0m   [33mGitPullRequest[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m46 |[0m   [33mGrid2X2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m47 |[0m   [33mInbox[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m48 |[0m   [33mLayoutList[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m49 |[0m   [33mList[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m50 |[0m   [33mLoader2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m51 |[0m   [33mMoon[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m52 |[0m   [33mPaperclip[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m53 |[0m   [33mPlay[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m54 |[0m   [33mPlus[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m55 |[0m   [33mSearch[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m56 |[0m   [33mSend[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m57 |[0m   [33mSparkles[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m58 |[0m   [33mTable2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m59 |[0m   [33mTags[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m60 |[0m   [33mUpload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m61 |[0m   [33mWand2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m62 |[0m   [33mZap[0m,
+  [90m   |[0m [31m[1m^^^^^^[0m
+[31m[1m>[0m [90m63 |[0m   [33mTerminalSquare[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m64 |[0m } [36mfrom[0m [32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m65 |[0m [36mimport[0m {
+  [90m66 |[0m   heatmap,
+  [90m67 |[0m   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+
+./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  [90m29 |[0m   [33mYAxis[0m,
+  [90m30 |[0m } [36mfrom[0m [32m"recharts"[0m;
+[31m[1m>[0m [90m31 |[0m [36mimport[0m {
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m32 |[0m   [33mActivity[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m33 |[0m   [33mBraces[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m34 |[0m   [33mCalendarDays[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m35 |[0m   [33mCheckCircle2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m36 |[0m   [33mCircle[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m37 |[0m   [33mClock3[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m38 |[0m   [33mCode2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m39 |[0m   [33mDownload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m40 |[0m   [33mFile[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m41 |[0m   [33mFileImage[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m42 |[0m   [33mFileText[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m43 |[0m   [33mFolder[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m44 |[0m   [33mGithub[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m45 |[0m   [33mGitPullRequest[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m46 |[0m   [33mGrid2X2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m47 |[0m   [33mInbox[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m48 |[0m   [33mLayoutList[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m49 |[0m   [33mList[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m50 |[0m   [33mLoader2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m51 |[0m   [33mMoon[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m52 |[0m   [33mPaperclip[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m53 |[0m   [33mPlay[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m54 |[0m   [33mPlus[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m55 |[0m   [33mSearch[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m56 |[0m   [33mSend[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m57 |[0m   [33mSparkles[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m58 |[0m   [33mTable2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m59 |[0m   [33mTags[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m60 |[0m   [33mUpload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m61 |[0m   [33mWand2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m62 |[0m   [33mZap[0m,
+  [90m   |[0m [31m[1m^^^^^^[0m
+[31m[1m>[0m [90m63 |[0m   [33mTerminalSquare[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m64 |[0m } [36mfrom[0m [32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m65 |[0m [36mimport[0m {
+  [90m66 |[0m   heatmap,
+  [90m67 |[0m   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-ssr] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+⨯ ./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  [90m29 |[0m   [33mYAxis[0m,
+  [90m30 |[0m } [36mfrom[0m [32m"recharts"[0m;
+[31m[1m>[0m [90m31 |[0m [36mimport[0m {
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m32 |[0m   [33mActivity[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m33 |[0m   [33mBraces[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m34 |[0m   [33mCalendarDays[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m35 |[0m   [33mCheckCircle2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m36 |[0m   [33mCircle[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m37 |[0m   [33mClock3[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m38 |[0m   [33mCode2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m39 |[0m   [33mDownload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m40 |[0m   [33mFile[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m41 |[0m   [33mFileImage[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m42 |[0m   [33mFileText[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m43 |[0m   [33mFolder[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m44 |[0m   [33mGithub[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m45 |[0m   [33mGitPullRequest[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m46 |[0m   [33mGrid2X2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m47 |[0m   [33mInbox[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m48 |[0m   [33mLayoutList[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m49 |[0m   [33mList[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m50 |[0m   [33mLoader2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m51 |[0m   [33mMoon[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m52 |[0m   [33mPaperclip[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m53 |[0m   [33mPlay[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m54 |[0m   [33mPlus[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m55 |[0m   [33mSearch[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m56 |[0m   [33mSend[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m57 |[0m   [33mSparkles[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m58 |[0m   [33mTable2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m59 |[0m   [33mTags[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m60 |[0m   [33mUpload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m61 |[0m   [33mWand2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m62 |[0m   [33mZap[0m,
+  [90m   |[0m [31m[1m^^^^^^[0m
+[31m[1m>[0m [90m63 |[0m   [33mTerminalSquare[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m64 |[0m } [36mfrom[0m [32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m65 |[0m [36mimport[0m {
+  [90m66 |[0m   heatmap,
+  [90m67 |[0m   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+
+./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  [90m29 |[0m   [33mYAxis[0m,
+  [90m30 |[0m } [36mfrom[0m [32m"recharts"[0m;
+[31m[1m>[0m [90m31 |[0m [36mimport[0m {
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m32 |[0m   [33mActivity[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m33 |[0m   [33mBraces[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m34 |[0m   [33mCalendarDays[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m35 |[0m   [33mCheckCircle2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m36 |[0m   [33mCircle[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m37 |[0m   [33mClock3[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m38 |[0m   [33mCode2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m39 |[0m   [33mDownload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m40 |[0m   [33mFile[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m41 |[0m   [33mFileImage[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m42 |[0m   [33mFileText[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m43 |[0m   [33mFolder[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m44 |[0m   [33mGithub[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m45 |[0m   [33mGitPullRequest[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m46 |[0m   [33mGrid2X2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m47 |[0m   [33mInbox[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m48 |[0m   [33mLayoutList[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m49 |[0m   [33mList[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m50 |[0m   [33mLoader2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m51 |[0m   [33mMoon[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m52 |[0m   [33mPaperclip[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m53 |[0m   [33mPlay[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m54 |[0m   [33mPlus[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m55 |[0m   [33mSearch[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m56 |[0m   [33mSend[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m57 |[0m   [33mSparkles[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m58 |[0m   [33mTable2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m59 |[0m   [33mTags[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m60 |[0m   [33mUpload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m61 |[0m   [33mWand2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m62 |[0m   [33mZap[0m,
+  [90m   |[0m [31m[1m^^^^^^[0m
+[31m[1m>[0m [90m63 |[0m   [33mTerminalSquare[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m64 |[0m } [36mfrom[0m [32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m65 |[0m [36mimport[0m {
+  [90m66 |[0m   heatmap,
+  [90m67 |[0m   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-ssr] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+⨯ ./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  [90m29 |[0m   [33mYAxis[0m,
+  [90m30 |[0m } [36mfrom[0m [32m"recharts"[0m;
+[31m[1m>[0m [90m31 |[0m [36mimport[0m {
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m32 |[0m   [33mActivity[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m33 |[0m   [33mBraces[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m34 |[0m   [33mCalendarDays[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m35 |[0m   [33mCheckCircle2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m36 |[0m   [33mCircle[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m37 |[0m   [33mClock3[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m38 |[0m   [33mCode2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m39 |[0m   [33mDownload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m40 |[0m   [33mFile[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m41 |[0m   [33mFileImage[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m42 |[0m   [33mFileText[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m43 |[0m   [33mFolder[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m44 |[0m   [33mGithub[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m45 |[0m   [33mGitPullRequest[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m46 |[0m   [33mGrid2X2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m47 |[0m   [33mInbox[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m48 |[0m   [33mLayoutList[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m49 |[0m   [33mList[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m50 |[0m   [33mLoader2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m51 |[0m   [33mMoon[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m52 |[0m   [33mPaperclip[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m53 |[0m   [33mPlay[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m54 |[0m   [33mPlus[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m55 |[0m   [33mSearch[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m56 |[0m   [33mSend[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m57 |[0m   [33mSparkles[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m58 |[0m   [33mTable2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m59 |[0m   [33mTags[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m60 |[0m   [33mUpload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m61 |[0m   [33mWand2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m62 |[0m   [33mZap[0m,
+  [90m   |[0m [31m[1m^^^^^^[0m
+[31m[1m>[0m [90m63 |[0m   [33mTerminalSquare[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m64 |[0m } [36mfrom[0m [32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m65 |[0m [36mimport[0m {
+  [90m66 |[0m   heatmap,
+  [90m67 |[0m   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+
+./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  [90m29 |[0m   [33mYAxis[0m,
+  [90m30 |[0m } [36mfrom[0m [32m"recharts"[0m;
+[31m[1m>[0m [90m31 |[0m [36mimport[0m {
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m32 |[0m   [33mActivity[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m33 |[0m   [33mBraces[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m34 |[0m   [33mCalendarDays[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m35 |[0m   [33mCheckCircle2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m36 |[0m   [33mCircle[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m37 |[0m   [33mClock3[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m38 |[0m   [33mCode2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m39 |[0m   [33mDownload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m40 |[0m   [33mFile[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m41 |[0m   [33mFileImage[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m42 |[0m   [33mFileText[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m43 |[0m   [33mFolder[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m44 |[0m   [33mGithub[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m45 |[0m   [33mGitPullRequest[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m46 |[0m   [33mGrid2X2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m47 |[0m   [33mInbox[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m48 |[0m   [33mLayoutList[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m49 |[0m   [33mList[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m50 |[0m   [33mLoader2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m51 |[0m   [33mMoon[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m52 |[0m   [33mPaperclip[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m53 |[0m   [33mPlay[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m54 |[0m   [33mPlus[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m55 |[0m   [33mSearch[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m56 |[0m   [33mSend[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m57 |[0m   [33mSparkles[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m58 |[0m   [33mTable2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m59 |[0m   [33mTags[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m60 |[0m   [33mUpload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m61 |[0m   [33mWand2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m62 |[0m   [33mZap[0m,
+  [90m   |[0m [31m[1m^^^^^^[0m
+[31m[1m>[0m [90m63 |[0m   [33mTerminalSquare[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m64 |[0m } [36mfrom[0m [32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m65 |[0m [36mimport[0m {
+  [90m66 |[0m   heatmap,
+  [90m67 |[0m   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-ssr] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+ GET / 500 in 19ms (next.js: 8ms, application-code: 11ms)
+[browser] Uncaught Error: ./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  29 |   YAxis,
+  30 | } from "recharts";
+> 31 | import {
+     | ^^^^^^^
+> 32 |   Activity,
+     | ^^^^^^^^^^^
+> 33 |   Braces,
+     | ^^^^^^^^^
+> 34 |   CalendarDays,
+     | ^^^^^^^^^^^^^^^
+> 35 |   CheckCircle2,
+     | ^^^^^^^^^^^^^^^
+> 36 |   Circle,
+     | ^^^^^^^^^
+> 37 |   Clock3,
+     | ^^^^^^^^^
+> 38 |   Code2,
+     | ^^^^^^^^
+> 39 |   Download,
+     | ^^^^^^^^^^^
+> 40 |   File,
+     | ^^^^^^^
+> 41 |   FileImage,
+     | ^^^^^^^^^^^^
+> 42 |   FileText,
+     | ^^^^^^^^^^^
+> 43 |   Folder,
+     | ^^^^^^^^^
+> 44 |   Github,
+     | ^^^^^^^^^
+> 45 |   GitPullRequest,
+     | ^^^^^^^^^^^^^^^^^
+> 46 |   Grid2X2,
+     | ^^^^^^^^^^
+> 47 |   Inbox,
+     | ^^^^^^^^
+> 48 |   LayoutList,
+     | ^^^^^^^^^^^^^
+> 49 |   List,
+     | ^^^^^^^
+> 50 |   Loader2,
+     | ^^^^^^^^^^
+> 51 |   Moon,
+     | ^^^^^^^
+> 52 |   Paperclip,
+     | ^^^^^^^^^^^^
+> 53 |   Play,
+     | ^^^^^^^
+> 54 |   Plus,
+     | ^^^^^^^
+> 55 |   Search,
+     | ^^^^^^^^^
+> 56 |   Send,
+     | ^^^^^^^
+> 57 |   Sparkles,
+     | ^^^^^^^^^^^
+> 58 |   Table2,
+     | ^^^^^^^^^
+> 59 |   Tags,
+     | ^^^^^^^
+> 60 |   Upload,
+     | ^^^^^^^^^
+> 61 |   Wand2,
+     | ^^^^^^^^
+> 62 |   Zap,
+     | ^^^^^^
+> 63 |   TerminalSquare,
+     | ^^^^^^^^^^^^^^^^^
+> 64 | } from "lucide-react";
+     | ^^^^^^^^^^^^^^^^^^^^^^
+  65 | import {
+  66 |   heatmap,
+  67 |   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+    at <unknown> (Error: ./src/components/os/app-modules.tsx:31:1)
+    at <unknown> (Error: (./src/components/os/app-modules.tsx:31:1)
+⨯ ./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  [90m29 |[0m   [33mYAxis[0m,
+  [90m30 |[0m } [36mfrom[0m [32m"recharts"[0m;
+[31m[1m>[0m [90m31 |[0m [36mimport[0m {
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m32 |[0m   [33mActivity[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m33 |[0m   [33mBraces[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m34 |[0m   [33mCalendarDays[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m35 |[0m   [33mCheckCircle2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m36 |[0m   [33mCircle[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m37 |[0m   [33mClock3[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m38 |[0m   [33mCode2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m39 |[0m   [33mDownload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m40 |[0m   [33mFile[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m41 |[0m   [33mFileImage[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m42 |[0m   [33mFileText[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m43 |[0m   [33mFolder[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m44 |[0m   [33mGithub[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m45 |[0m   [33mGitPullRequest[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m46 |[0m   [33mGrid2X2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m47 |[0m   [33mInbox[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m48 |[0m   [33mLayoutList[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m49 |[0m   [33mList[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m50 |[0m   [33mLoader2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m51 |[0m   [33mMoon[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m52 |[0m   [33mPaperclip[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m53 |[0m   [33mPlay[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m54 |[0m   [33mPlus[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m55 |[0m   [33mSearch[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m56 |[0m   [33mSend[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m57 |[0m   [33mSparkles[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m58 |[0m   [33mTable2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m59 |[0m   [33mTags[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m60 |[0m   [33mUpload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m61 |[0m   [33mWand2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m62 |[0m   [33mZap[0m,
+  [90m   |[0m [31m[1m^^^^^^[0m
+[31m[1m>[0m [90m63 |[0m   [33mTerminalSquare[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m64 |[0m } [36mfrom[0m [32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m65 |[0m [36mimport[0m {
+  [90m66 |[0m   heatmap,
+  [90m67 |[0m   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+
+./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  [90m29 |[0m   [33mYAxis[0m,
+  [90m30 |[0m } [36mfrom[0m [32m"recharts"[0m;
+[31m[1m>[0m [90m31 |[0m [36mimport[0m {
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m32 |[0m   [33mActivity[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m33 |[0m   [33mBraces[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m34 |[0m   [33mCalendarDays[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m35 |[0m   [33mCheckCircle2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m36 |[0m   [33mCircle[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m37 |[0m   [33mClock3[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m38 |[0m   [33mCode2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m39 |[0m   [33mDownload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m40 |[0m   [33mFile[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m41 |[0m   [33mFileImage[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m42 |[0m   [33mFileText[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m43 |[0m   [33mFolder[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m44 |[0m   [33mGithub[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m45 |[0m   [33mGitPullRequest[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m46 |[0m   [33mGrid2X2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m47 |[0m   [33mInbox[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m48 |[0m   [33mLayoutList[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m49 |[0m   [33mList[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m50 |[0m   [33mLoader2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+[31m[1m>[0m [90m51 |[0m   [33mMoon[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m52 |[0m   [33mPaperclip[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m53 |[0m   [33mPlay[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m54 |[0m   [33mPlus[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m55 |[0m   [33mSearch[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m56 |[0m   [33mSend[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m57 |[0m   [33mSparkles[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m58 |[0m   [33mTable2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m59 |[0m   [33mTags[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m60 |[0m   [33mUpload[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m61 |[0m   [33mWand2[0m,
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m62 |[0m   [33mZap[0m,
+  [90m   |[0m [31m[1m^^^^^^[0m
+[31m[1m>[0m [90m63 |[0m   [33mTerminalSquare[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m64 |[0m } [36mfrom[0m [32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m65 |[0m [36mimport[0m {
+  [90m66 |[0m   heatmap,
+  [90m67 |[0m   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-ssr] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+ GET / 500 in 26ms (next.js: 14ms, application-code: 12ms)
+[browser] Uncaught Error: ./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  29 |   YAxis,
+  30 | } from "recharts";
+> 31 | import {
+     | ^^^^^^^
+> 32 |   Activity,
+     | ^^^^^^^^^^^
+> 33 |   Braces,
+     | ^^^^^^^^^
+> 34 |   CalendarDays,
+     | ^^^^^^^^^^^^^^^
+> 35 |   CheckCircle2,
+     | ^^^^^^^^^^^^^^^
+> 36 |   Circle,
+     | ^^^^^^^^^
+> 37 |   Clock3,
+     | ^^^^^^^^^
+> 38 |   Code2,
+     | ^^^^^^^^
+> 39 |   Download,
+     | ^^^^^^^^^^^
+> 40 |   File,
+     | ^^^^^^^
+> 41 |   FileImage,
+     | ^^^^^^^^^^^^
+> 42 |   FileText,
+     | ^^^^^^^^^^^
+> 43 |   Folder,
+     | ^^^^^^^^^
+> 44 |   Github,
+     | ^^^^^^^^^
+> 45 |   GitPullRequest,
+     | ^^^^^^^^^^^^^^^^^
+> 46 |   Grid2X2,
+     | ^^^^^^^^^^
+> 47 |   Inbox,
+     | ^^^^^^^^
+> 48 |   LayoutList,
+     | ^^^^^^^^^^^^^
+> 49 |   List,
+     | ^^^^^^^
+> 50 |   Loader2,
+     | ^^^^^^^^^^
+> 51 |   Moon,
+     | ^^^^^^^
+> 52 |   Paperclip,
+     | ^^^^^^^^^^^^
+> 53 |   Play,
+     | ^^^^^^^
+> 54 |   Plus,
+     | ^^^^^^^
+> 55 |   Search,
+     | ^^^^^^^^^
+> 56 |   Send,
+     | ^^^^^^^
+> 57 |   Sparkles,
+     | ^^^^^^^^^^^
+> 58 |   Table2,
+     | ^^^^^^^^^
+> 59 |   Tags,
+     | ^^^^^^^
+> 60 |   Upload,
+     | ^^^^^^^^^
+> 61 |   Wand2,
+     | ^^^^^^^^
+> 62 |   Zap,
+     | ^^^^^^
+> 63 |   TerminalSquare,
+     | ^^^^^^^^^^^^^^^^^
+> 64 | } from "lucide-react";
+     | ^^^^^^^^^^^^^^^^^^^^^^
+  65 | import {
+  66 |   heatmap,
+  67 |   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+
+    at <unknown> (Error: ./src/components/os/app-modules.tsx:31:1)
+    at <unknown> (Error: (./src/components/os/app-modules.tsx:31:1)
+[browser] ./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  29 |   YAxis,
+  30 | } from "recharts";
+> 31 | import {
+     | ^^^^^^^
+> 32 |   Activity,
+     | ^^^^^^^^^^^
+> 33 |   Braces,
+     | ^^^^^^^^^
+> 34 |   CalendarDays,
+     | ^^^^^^^^^^^^^^^
+> 35 |   CheckCircle2,
+     | ^^^^^^^^^^^^^^^
+> 36 |   Circle,
+     | ^^^^^^^^^
+> 37 |   Clock3,
+     | ^^^^^^^^^
+> 38 |   Code2,
+     | ^^^^^^^^
+> 39 |   Download,
+     | ^^^^^^^^^^^
+> 40 |   File,
+     | ^^^^^^^
+> 41 |   FileImage,
+     | ^^^^^^^^^^^^
+> 42 |   FileText,
+     | ^^^^^^^^^^^
+> 43 |   Folder,
+     | ^^^^^^^^^
+> 44 |   Github,
+     | ^^^^^^^^^
+> 45 |   GitPullRequest,
+     | ^^^^^^^^^^^^^^^^^
+> 46 |   Grid2X2,
+     | ^^^^^^^^^^
+> 47 |   Inbox,
+     | ^^^^^^^^
+> 48 |   LayoutList,
+     | ^^^^^^^^^^^^^
+> 49 |   List,
+     | ^^^^^^^
+> 50 |   Loader2,
+     | ^^^^^^^^^^
+> 51 |   Moon,
+     | ^^^^^^^
+> 52 |   Paperclip,
+     | ^^^^^^^^^^^^
+> 53 |   Play,
+     | ^^^^^^^
+> 54 |   Plus,
+     | ^^^^^^^
+> 55 |   Search,
+     | ^^^^^^^^^
+> 56 |   Send,
+     | ^^^^^^^
+> 57 |   Sparkles,
+     | ^^^^^^^^^^^
+> 58 |   Table2,
+     | ^^^^^^^^^
+> 59 |   Tags,
+     | ^^^^^^^
+> 60 |   Upload,
+     | ^^^^^^^^^
+> 61 |   Wand2,
+     | ^^^^^^^^
+> 62 |   Zap,
+     | ^^^^^^
+> 63 |   TerminalSquare,
+     | ^^^^^^^^^^^^^^^^^
+> 64 | } from "lucide-react";
+     | ^^^^^^^^^^^^^^^^^^^^^^
+  65 | import {
+  66 |   heatmap,
+  67 |   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component] 
+[browser] ./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  29 |   YAxis,
+  30 | } from "recharts";
+> 31 | import {
+     | ^^^^^^^
+> 32 |   Activity,
+     | ^^^^^^^^^^^
+> 33 |   Braces,
+     | ^^^^^^^^^
+> 34 |   CalendarDays,
+     | ^^^^^^^^^^^^^^^
+> 35 |   CheckCircle2,
+     | ^^^^^^^^^^^^^^^
+> 36 |   Circle,
+     | ^^^^^^^^^
+> 37 |   Clock3,
+     | ^^^^^^^^^
+> 38 |   Code2,
+     | ^^^^^^^^
+> 39 |   Download,
+     | ^^^^^^^^^^^
+> 40 |   File,
+     | ^^^^^^^
+> 41 |   FileImage,
+     | ^^^^^^^^^^^^
+> 42 |   FileText,
+     | ^^^^^^^^^^^
+> 43 |   Folder,
+     | ^^^^^^^^^
+> 44 |   Github,
+     | ^^^^^^^^^
+> 45 |   GitPullRequest,
+     | ^^^^^^^^^^^^^^^^^
+> 46 |   Grid2X2,
+     | ^^^^^^^^^^
+> 47 |   Inbox,
+     | ^^^^^^^^
+> 48 |   LayoutList,
+     | ^^^^^^^^^^^^^
+> 49 |   List,
+     | ^^^^^^^
+> 50 |   Loader2,
+     | ^^^^^^^^^^
+> 51 |   Moon,
+     | ^^^^^^^
+> 52 |   Paperclip,
+     | ^^^^^^^^^^^^
+> 53 |   Play,
+     | ^^^^^^^
+> 54 |   Plus,
+     | ^^^^^^^
+> 55 |   Search,
+     | ^^^^^^^^^
+> 56 |   Send,
+     | ^^^^^^^
+> 57 |   Sparkles,
+     | ^^^^^^^^^^^
+> 58 |   Table2,
+     | ^^^^^^^^^
+> 59 |   Tags,
+     | ^^^^^^^
+> 60 |   Upload,
+     | ^^^^^^^^^
+> 61 |   Wand2,
+     | ^^^^^^^^
+> 62 |   Zap,
+     | ^^^^^^
+> 63 |   TerminalSquare,
+     | ^^^^^^^^^^^^^^^^^
+> 64 | } from "lucide-react";
+     | ^^^^^^^^^^^^^^^^^^^^^^
+  65 | import {
+  66 |   heatmap,
+  67 |   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-ssr] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component] 
+[browser] ./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  29 |   YAxis,
+  30 | } from "recharts";
+> 31 | import {
+     | ^^^^^^^
+> 32 |   Activity,
+     | ^^^^^^^^^^^
+> 33 |   Braces,
+     | ^^^^^^^^^
+> 34 |   CalendarDays,
+     | ^^^^^^^^^^^^^^^
+> 35 |   CheckCircle2,
+     | ^^^^^^^^^^^^^^^
+> 36 |   Circle,
+     | ^^^^^^^^^
+> 37 |   Clock3,
+     | ^^^^^^^^^
+> 38 |   Code2,
+     | ^^^^^^^^
+> 39 |   Download,
+     | ^^^^^^^^^^^
+> 40 |   File,
+     | ^^^^^^^
+> 41 |   FileImage,
+     | ^^^^^^^^^^^^
+> 42 |   FileText,
+     | ^^^^^^^^^^^
+> 43 |   Folder,
+     | ^^^^^^^^^
+> 44 |   Github,
+     | ^^^^^^^^^
+> 45 |   GitPullRequest,
+     | ^^^^^^^^^^^^^^^^^
+> 46 |   Grid2X2,
+     | ^^^^^^^^^^
+> 47 |   Inbox,
+     | ^^^^^^^^
+> 48 |   LayoutList,
+     | ^^^^^^^^^^^^^
+> 49 |   List,
+     | ^^^^^^^
+> 50 |   Loader2,
+     | ^^^^^^^^^^
+> 51 |   Moon,
+     | ^^^^^^^
+> 52 |   Paperclip,
+     | ^^^^^^^^^^^^
+> 53 |   Play,
+     | ^^^^^^^
+> 54 |   Plus,
+     | ^^^^^^^
+> 55 |   Search,
+     | ^^^^^^^^^
+> 56 |   Send,
+     | ^^^^^^^
+> 57 |   Sparkles,
+     | ^^^^^^^^^^^
+> 58 |   Table2,
+     | ^^^^^^^^^
+> 59 |   Tags,
+     | ^^^^^^^
+> 60 |   Upload,
+     | ^^^^^^^^^
+> 61 |   Wand2,
+     | ^^^^^^^^
+> 62 |   Zap,
+     | ^^^^^^
+> 63 |   TerminalSquare,
+     | ^^^^^^^^^^^^^^^^^
+> 64 | } from "lucide-react";
+     | ^^^^^^^^^^^^^^^^^^^^^^
+  65 | import {
+  66 |   heatmap,
+  67 |   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component] 
+[browser] ./src/components/os/app-modules.tsx:31:1
+Export Github doesn't exist in target module
+  29 |   YAxis,
+  30 | } from "recharts";
+> 31 | import {
+     | ^^^^^^^
+> 32 |   Activity,
+     | ^^^^^^^^^^^
+> 33 |   Braces,
+     | ^^^^^^^^^
+> 34 |   CalendarDays,
+     | ^^^^^^^^^^^^^^^
+> 35 |   CheckCircle2,
+     | ^^^^^^^^^^^^^^^
+> 36 |   Circle,
+     | ^^^^^^^^^
+> 37 |   Clock3,
+     | ^^^^^^^^^
+> 38 |   Code2,
+     | ^^^^^^^^
+> 39 |   Download,
+     | ^^^^^^^^^^^
+> 40 |   File,
+     | ^^^^^^^
+> 41 |   FileImage,
+     | ^^^^^^^^^^^^
+> 42 |   FileText,
+     | ^^^^^^^^^^^
+> 43 |   Folder,
+     | ^^^^^^^^^
+> 44 |   Github,
+     | ^^^^^^^^^
+> 45 |   GitPullRequest,
+     | ^^^^^^^^^^^^^^^^^
+> 46 |   Grid2X2,
+     | ^^^^^^^^^^
+> 47 |   Inbox,
+     | ^^^^^^^^
+> 48 |   LayoutList,
+     | ^^^^^^^^^^^^^
+> 49 |   List,
+     | ^^^^^^^
+> 50 |   Loader2,
+     | ^^^^^^^^^^
+> 51 |   Moon,
+     | ^^^^^^^
+> 52 |   Paperclip,
+     | ^^^^^^^^^^^^
+> 53 |   Play,
+     | ^^^^^^^
+> 54 |   Plus,
+     | ^^^^^^^
+> 55 |   Search,
+     | ^^^^^^^^^
+> 56 |   Send,
+     | ^^^^^^^
+> 57 |   Sparkles,
+     | ^^^^^^^^^^^
+> 58 |   Table2,
+     | ^^^^^^^^^
+> 59 |   Tags,
+     | ^^^^^^^
+> 60 |   Upload,
+     | ^^^^^^^^^
+> 61 |   Wand2,
+     | ^^^^^^^^
+> 62 |   Zap,
+     | ^^^^^^
+> 63 |   TerminalSquare,
+     | ^^^^^^^^^^^^^^^^^
+> 64 | } from "lucide-react";
+     | ^^^^^^^^^^^^^^^^^^^^^^
+  65 | import {
+  66 |   heatmap,
+  67 |   initialCalendar,
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-ssr] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/os/app-modules.tsx [Client Component Browser]
+    ./src/components/os/os-experience.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Client Component Browser]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/os/app-modules.tsx [Client Component SSR]
+    ./src/components/os/os-experience.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Client Component SSR]
+    ./src/components/buildspace-app.tsx [Server Component]
+    ./src/app/page.tsx [Server Component] 
+[?25h
